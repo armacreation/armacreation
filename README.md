@@ -1,49 +1,56 @@
-# Hi there, I'm Arma Arshad! 👋
+# Hi, I'm Arma Arshad 👋
 
-### 🎓 BS Artificial Intelligence Student | Aspiring AI Developer
+### Artificial Intelligence Student | Aspiring AI/ML Developer
 
-Welcome to my GitHub profile! I'm an undergraduate AI student passionate about technology, programming, and building intelligent solutions.
+Welcome to my GitHub profile! I'm a BS Artificial Intelligence student passionate about Machine Learning, Generative AI, and building practical technology solutions.
 
-### 👩‍💻 About Me
+## 👩‍💻 About Me
 
-- 🎓 Studying BS Artificial Intelligence.
-- 🌱 Currently learning Machine Learning and Generative AI.
+- 🎓 Pursuing BS in Artificial Intelligence.
+- 🌱 Learning Machine Learning and Generative AI.
 - 💡 Interested in developing real-world AI applications.
-- 🚀 Building practical projects to improve my development skills.
-- 🎯 Working towards becoming a professional AI Developer.
+- 🚀 Building practical projects to strengthen my programming and problem-solving skills.
+- 🎯 Aspiring to become a professional AI/ML Developer.
 
-### 🛠️ Technologies & Skills
+## 🛠️ Technical Skills
 
-- Python
-- Machine Learning
-- Generative AI
-- SQL
-- HTML & CSS
-- JavaScript
-- Git & GitHub
+- **Programming:** Python
+- **Machine Learning:** Scikit-learn, Linear Regression, Model Evaluation
+- **Data Handling:** Pandas, NumPy
+- **AI Development:** Generative AI, AI Agents
+- **Web Development:** Streamlit, HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code
 
-### 🚀 My Projects
+## 🚀 Featured Projects
 
-**1. Customer Support AI Agent**
+### 1. Heart Disease Prediction
+A machine learning application that predicts heart disease risk using patient health features.
 
-An AI-powered customer support application that answers customer queries.
+**Technologies:** Python, Scikit-learn, Pandas, Streamlit.
 
-**2. CineReview**
+[View Project](https://github.com/armacreation/Heart-Disease-Prediction)
 
-A movie review website with user authentication and review functionality.
+### 2. House Price Prediction
+A machine learning web application that estimates house prices using property features and Linear Regression.
 
-**3. Heart Disease Prediction**
+**Technologies:** Python, Scikit-learn, Pandas, Streamlit.
 
-A Machine Learning project for predicting heart disease.
+[View Project](https://github.com/armacreation/House-Price-Prediction)
 
-**4. Lead Qualification AI Agent**
+### 3. Customer Support AI Agent
+An academic team project featuring an AI-powered customer support chatbot. My contribution included testing chatbot responses across different customer queries.
 
-An AI automation project built using n8n.
+[View Live Project](https://customer-support-ai-agent-pi.vercel.app/team)
 
-### 🌐 Connect With Me
+### 4. CineReview
+A movie review web application project currently under development.
+
+[View Repository](https://github.com/armacreation/cineReview)
+
+## 📫 Connect With Me
 
 - GitHub: [@armacreation](https://github.com/armacreation)
 
 ---
 
-⭐ Thanks for visiting my profile!
+*Always learning, building, and growing in Artificial Intelligence.* 🚀
